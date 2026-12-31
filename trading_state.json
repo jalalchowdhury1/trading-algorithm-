@@ -1,6 +1,6 @@
 {
-  "holding": "TQQQ + TQQQ/BIL",
-  "sent_at": "2026-12-21T14:41:02",
+  "holding": "SQQQ + BIL",
+  "sent_at": "2026-12-31T16:11:15",
   "source": "NUTS /evaluate",
   "bands": {
     "SPY RSI(10) > 80": "QUIET",
